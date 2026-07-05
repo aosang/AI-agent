@@ -1,0 +1,28 @@
+# 依赖
+node_modules/
+
+# 构建产物
+dist/
+build/
+*.tsbuildinfo
+
+# 环境变量 / 密钥（即使现在没有，也建议加上）
+.env
+.env.*
+!.env.example
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 编辑器
+.vscode/
+.idea/
+
+# 日志
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# 可选：锁文件若你只想保留 pnpm，可忽略 npm 的
+# package-lock.json
